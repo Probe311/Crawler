@@ -1,0 +1,24 @@
+{
+  "name": "seo-crawler-o2switch",
+  "version": "1.0.0",
+  "description": "SEO Crawler déployé sur O2switch",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js",
+    "install-all": "npm install && cd frontend && npm install && cd ../functions && npm install && cd ..",
+    "dev:frontend": "cd frontend && npm start",
+    "dev:backend": "cd functions && npm run dev",
+    "build": "cd frontend && npm run build",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "dotenv": "^16.0.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
