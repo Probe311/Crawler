@@ -1,0 +1,15 @@
+{
+  "app_type": "node",
+  "startup_file": "app.js",
+  "environment": "production",
+  "node_path": "/usr/bin/node",
+  "app_root": "/home/julienv/crawler.julienvaissier.fr",
+  "user": "julienv",
+  "group": "julienv",
+  "min_instances": 1,
+  "max_instances": 2,
+  "spawn_method": "smart",
+  "restart_dir": "tmp",
+  "max_preloader_instances": 0,
+  "preload_app": false
+}
