@@ -23,3 +23,6 @@ backend/google-search-console-key.json.json
 
 # OS
 .DS_Store
+
+# Config serveur o2switch (contient le mot de passe MySQL)
+o2switch.config.js
